@@ -1,0 +1,181 @@
+
+.font-work-sans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+body{
+    margin:0px;
+}
+
+
+.container{
+    position: relative;
+    width:100%;
+
+}
+
+.container img{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+.container .banner-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    text-align:right;
+    max-width:525px;
+    max-height:228px;
+}
+.banner-content h1{
+    font-family:work-Sans;
+    font-size:65px;
+    font-weight: bold;
+    color:#151414;
+    margin-bottom:24px;
+
+}
+
+.banner-content p{
+    line-height:26px ;
+    font-size:16px;
+    color:#444343;
+    margin-bottom:32px;
+
+}
+
+.btn{
+    width:160px;
+    height:64px;
+    padding:21px 25px 20px 26px;
+    background-color: #F15B22;
+    color:white;
+    border-radius:5px;
+    border:none;
+
+}
+
+
+.description{
+    width:71%;
+    max-width:1140px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    gap:87px;
+
+
+}
+
+.descrip-img img{
+    width:569px;
+    height:723.3px;
+   
+   
+
+}
+
+.description .fails{
+    width:416px;
+    height:400px;
+
+}
+
+.fails h2{
+    color:#151414;
+    font-weight: bold;
+    font-size:40px;
+    margin-bottom:24px;
+
+}
+
+.fails p{
+    color:#444343;
+    line-height: 26px;
+    font-size:16px;
+    margin-bottom:16px;
+
+}
+
+.fails ul{
+    list-style-type: none;
+
+}
+
+.fails ul li{
+    color:#151414;
+    margin-left:10px;
+    margin-bottom:8px;
+
+}
+
+.fails ul li .icon{
+    color:#16D887;
+
+}
+
+
+#MyPlan .plans{
+width:71%;
+max-width:1140px;
+margin:0 auto;
+margin-top:130px;
+}
+
+.plans h2{
+    color:#151414;
+    font-weight: bold;
+    font-size:40px;
+    text-align:center;
+    margin-bottom:50px;
+
+
+}
+
+.plans .card-box{
+    display:flex;
+    gap:129px;
+    margin-bottom:130px;
+
+}
+
+.positive{
+    width:71%;
+    max-width: 1140px;
+    height:300px;
+    background:linear-gradient(to right, rgba(255, 120, 0, 0.9) 0%, rgba(255, 120, 0, 0.5) 40%, rgba(255, 120, 0, 0) 100%),
+    url('/images/watch.png');
+    background-repeat: no-repeat;
+    margin:0 auto;
+    background-size: cover;
+    background-position: center;
+    padding:59px 617px 59px 64px;
+    margin-bottom:130px;
+   
+}
+
+.contain .positive{
+    width:459px;
+    height:182px;
+
+
+}
+
+.contain-positive h2{
+    color:white;
+    font-size:40px;
+    font-weight: bold;
+
+}
+
+.btn{
+    width:160px;
+    height:64px;
+    padding:21px 36px;
+    background-color:white;
+    color:#F15B22;
+    font-size:20px;
+    font-weight: bold;
+}
